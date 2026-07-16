@@ -1,0 +1,20 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@kuikly-open/render": '2.16.0',
+    "@kuiklybase/kuikly-location-ohos": "latest",
+    "@kuiklybase/kuikly-map-ohos": "file:../../KuiklyMapOhos",
+    "@ohos/apng": "^1.0.0-rc.8",
+    "@tencentmap/base": "latest",
+    "@tencentmap/map": "latest",
+    "libentry.so": "file:./src/main/cpp/types/libentry"
+  },
+  "overrides": {
+    "@kuikly-open/render": "2.16.0"
+  }
+}

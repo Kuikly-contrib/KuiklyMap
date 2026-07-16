@@ -1,0 +1,12 @@
+source 'https://cdn.cocoapods.org/'
+
+target 'iosApp' do
+  use_frameworks!
+  platform :ios, '14.1'
+  pod 'OpenKuiklyIOSRender' , '~> 2.16.0'
+  pod 'shared', :path => '../shared'
+  pod 'KuiklyLocationIOS', :git => 'https://github.com/Kuikly-contrib/KuiklyLocation.git', :branch => 'main'
+  pod 'KuiklyMapIOS', :path => '../'
+
+  pod 'SDWebImage'
+end

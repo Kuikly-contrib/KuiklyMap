@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "kuiklydemo"
+    },
+    {
+      "name": "fuzzy_location_permission",
+      "value": "用于获取您的大致位置以提供定位服务"
+    },
+    {
+      "name": "location_permission",
+      "value": "用于获取您的精确位置以提供定位服务"
+    }
+  ]
+}

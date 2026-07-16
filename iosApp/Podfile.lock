@@ -1,0 +1,70 @@
+PODS:
+  - KuiklyLocationIOS (0.0.1):
+    - OpenKuiklyIOSRender
+    - TencentLocationSDK (= 4.3.1)
+  - KuiklyMapIOS (0.0.1):
+    - OpenKuiklyIOSRender
+    - Tencent-MapFoundation (>= 3.3.0)
+    - Tencent-MapSDK (~> 5.1.0)
+    - Tencent-MapUtils (= 1.2.3)
+    - Tencent-MapVisualPlugin (= 3.1.0)
+  - OpenKuiklyIOSRender (2.16.0)
+  - SDWebImage (5.21.7):
+    - SDWebImage/Core (= 5.21.7)
+  - SDWebImage/Core (5.21.7)
+  - shared (1.0)
+  - Tencent-MapFoundation (5.2.3)
+  - Tencent-MapSDK (5.1.0):
+    - Tencent-MapFoundation (>= 3.3.0)
+  - Tencent-MapUtils (1.2.3):
+    - Tencent-MapSDK (>= 5.1.0)
+  - Tencent-MapVisualPlugin (3.1.0):
+    - Tencent-MapSDK (>= 5.1.0)
+  - TencentLocationSDK (4.3.1)
+
+DEPENDENCIES:
+  - KuiklyLocationIOS (from `https://github.com/Kuikly-contrib/KuiklyLocation.git`, branch `main`)
+  - KuiklyMapIOS (from `../`)
+  - OpenKuiklyIOSRender (~> 2.16.0)
+  - SDWebImage
+  - shared (from `../shared`)
+
+SPEC REPOS:
+  trunk:
+    - OpenKuiklyIOSRender
+    - SDWebImage
+    - Tencent-MapFoundation
+    - Tencent-MapSDK
+    - Tencent-MapUtils
+    - Tencent-MapVisualPlugin
+    - TencentLocationSDK
+
+EXTERNAL SOURCES:
+  KuiklyLocationIOS:
+    :branch: main
+    :git: https://github.com/Kuikly-contrib/KuiklyLocation.git
+  KuiklyMapIOS:
+    :path: "../"
+  shared:
+    :path: "../shared"
+
+CHECKOUT OPTIONS:
+  KuiklyLocationIOS:
+    :commit: c410676c7838171c3683e652f9a593a41dedc9d9
+    :git: https://github.com/Kuikly-contrib/KuiklyLocation.git
+
+SPEC CHECKSUMS:
+  KuiklyLocationIOS: bdab5f418fed370c3fe57301d214c4d67749ead2
+  KuiklyMapIOS: 9e9807d17f45e72502021dcf8bd430943f597032
+  OpenKuiklyIOSRender: 3892505076b198cb84f9e51668fb65e9062f7902
+  SDWebImage: e9fc87c1aab89a8ab1bbd74eba378c6f53be8abf
+  shared: 45c4d5a3fe6bf89e105d0ff0f3587f64ad21dd48
+  Tencent-MapFoundation: 36368d2dd52eb36bda8c4e93e6a6b7b9b99a5cbb
+  Tencent-MapSDK: 3af9389c260dada3b351518afb4a919ea5f49ee5
+  Tencent-MapUtils: 7ec07254d0ce9a538fabcb0797a9ba270542b328
+  Tencent-MapVisualPlugin: 70e77189eb4ddb513ff24c1ac9aa16232941c234
+  TencentLocationSDK: ee635ecf243eee9178583e13fb81d052fd095ec6
+
+PODFILE CHECKSUM: 802f8abc12366517da3834010a836a584d9331a1
+
+COCOAPODS: 1.16.2

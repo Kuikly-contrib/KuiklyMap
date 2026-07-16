@@ -1,0 +1,24 @@
+{
+  "name": "@kuiklybase/kuikly-map-ohos",
+  "version": "0.0.2",
+  "description": "KuiklyMap HarmonyOS Native Module - map component implementation for Kuikly framework",
+  "main": "index.ets",
+  "author": "Kuikly Team",
+  "license": "MIT",
+  "dependencies": {
+    "@kuikly-open/render": "2.16.0",
+    "@tencentmap/base": "latest",
+    "@tencentmap/map": "latest",
+    "@tencentmap/location_sdk": "1.1.0"
+  },
+  "metadata": {
+    "sourceRoots": [
+      "./src/main"
+    ],
+    "debug": false
+  },
+  "compatibleSdkVersion": 12,
+  "compatibleSdkType": "OpenHarmony",
+  "obfuscated": false,
+  "modelVersion": "5.0.0"
+}
