@@ -14,8 +14,8 @@ Pod::Spec.new do |spec|
   spec.requires_arc     = true
   spec.frameworks       = 'Foundation', 'UIKit', 'CoreLocation', 'MapKit'
 
-  spec.source_files     = '*.{h,m}'
-  spec.public_header_files = '*.h'
+  spec.source_files     = 'KuiklyMapIOS/*.{h,m}'
+  spec.public_header_files = 'KuiklyMapIOS/*.h'
 
   spec.static_framework = true
 

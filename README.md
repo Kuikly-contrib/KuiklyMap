@@ -172,8 +172,8 @@ import QMapKit
 @main
 struct iOSApp: App {
     init() {
-        QMapServices.sharedServices().setPrivacyAgreement(true)
-        QMapServices.sharedServices().apiKey = "YOUR_TENCENT_MAP_KEY"
+        QMapServices.shared().setPrivacyAgreement(true)
+        QMapServices.shared().apiKey = "YOUR_TENCENT_MAP_KEY"
     }
     // ...
 }
